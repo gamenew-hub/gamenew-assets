@@ -4276,3 +4276,29 @@ body.is-post-page .game-post.is-full-post {
   transform:translateY(-2px);
   box-shadow:0 6px 18px rgba(34,158,217,.25);
 }
+
+
+.guide-download{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:100%;
+  max-width:256px;
+  box-sizing:border-box;
+  padding:16px 18px;
+  margin:20px auto 12px;
+  background:#1689e8;
+  color:#fff !important;
+  border-radius:10px;
+  text-decoration:none !important;
+  font-size:15px;
+  font-weight:700;
+  transition:all .25s ease;
+}
+
+.guide-download:hover{
+  background:#0875cf;
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(22,137,232,.25);
+}
