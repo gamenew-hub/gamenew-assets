@@ -4252,3 +4252,27 @@ body.is-post-page .game-post.is-full-post {
     border-color: #a18af0;
     transform: translateY(-2px);
 }
+
+.telegram-download{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:100%;
+  box-sizing:border-box;
+  padding:14px 18px;
+  margin-top:12px;
+  background:#229ED9;
+  color:#fff !important;
+  border-radius:10px;
+  text-decoration:none !important;
+  font-size:15px;
+  font-weight:700;
+  transition:all .25s ease;
+}
+
+.telegram-download:hover{
+  background:#168AC4;
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(34,158,217,.25);
+}
