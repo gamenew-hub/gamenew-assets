@@ -926,19 +926,21 @@ body {
 }
 
 
+
 .post-excerpt {
 
     color: var(--muted);
 
-    font-size: 13px;
+    font-size: 15px;
 
     line-height: 2;
 
-    max-height: 105px;
+    max-height: 180px;
 
     overflow: hidden;
 
 }
+
 
 
 .post-excerpt img {
@@ -4058,100 +4060,128 @@ body.is-post-page .game-post.is-full-post {
 .is-post-page .genre-filter {
     display: none !important;
 }
-/* =========================
+
+/* =========================================================
    POST SHARE BUTTONS
-========================= */
+========================================================= */
 
 .post-share {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 10px;
-    margin: 22px 0;
-    padding: 14px 16px;
+    gap: 7px;
+    margin: 16px 0;
+    padding: 10px 12px;
     background: #171717;
     border: 1px solid #333;
     border-right: 3px solid #e32626;
-    border-radius: 10px;
+    border-radius: 9px;
 }
 
 .post-share-label {
     color: #ddd;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
-    margin-left: 5px;
+    margin-left: 4px;
 }
 
 .post-share-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 105px;
-    padding: 9px 16px;
-    border-radius: 7px;
+    min-width: 85px;
+    padding: 7px 11px;
+    border-radius: 6px;
     color: #fff !important;
-    font-size: 13px;
+    font-size: 11px;
     font-weight: 700;
     text-decoration: none !important;
     transition: all 0.25s ease;
 }
 
+/* TELEGRAM */
+
 .share-telegram {
     background: #229ed9;
 }
+
+/* WHATSAPP */
 
 .share-whatsapp {
     background: #20a464;
 }
 
+/* X */
+
+.share-x {
+    background: #000;
+    border: 1px solid #555;
+    color: #fff !important;
+}
+
+.share-x:hover {
+    background: #222;
+    border-color: #888;
+}
+
+/* FACEBOOK */
+
+.share-facebook {
+    background: #1877F2;
+    border: 1px solid #1877F2;
+    color: #fff !important;
+}
+
+.share-facebook:hover {
+    background: #0d65d9;
+    border-color: #0d65d9;
+}
+
+/* NATIVE SHARE */
+
+.post-share-btn.share-native {
+    background: #7656d6;
+    color: #fff !important;
+    border: 1px solid #8b70e8;
+}
+
+.post-share-btn.share-native:hover {
+    background: #6242c2;
+    border-color: #a18af0;
+}
+
+/* SHARE HOVER */
+
 .post-share-btn:hover {
-    transform: translateY(-3px);
+    transform: translateY(-2px);
     filter: brightness(1.15);
-    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
 }
 
 .post-share-btn:active {
     transform: scale(0.97);
 }
 
-/* Mobile */
-@media (max-width: 600px) {
 
-    .post-share {
-        gap: 8px;
-        padding: 12px;
-    }
-
-    .post-share-label {
-        width: 100%;
-        margin-bottom: 3px;
-    }
-
-    .post-share-btn {
-        flex: 1;
-        min-width: 0;
-    }
-
-}
-/* =========================
+/* =========================================================
    SHARE NOTIFICATION
-========================= */
+========================================================= */
 
 .share-notice {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 7px 13px;
-    margin-right: 8px;
-    border-radius: 7px;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 6px;
     background: #183b2b;
     border: 1px solid #20a464;
     color: #55df91;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     opacity: 0;
     visibility: hidden;
-    transform: translateY(5px);
+    transform: translateY(4px);
     transition: all 0.3s ease;
 }
 
@@ -4161,38 +4191,34 @@ body.is-post-page .game-post.is-full-post {
     transform: translateY(0);
 }
 
-@media (max-width: 600px) {
-    .share-notice {
-        width: 100%;
-        margin: 5px 0 0;
-    }
-}
-/* =========================
+
+/* =========================================================
    MOBILE SHARE BAR
-========================= */
+========================================================= */
 
 @media (max-width: 600px) {
 
     .post-share {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 10px;
-        padding: 14px 12px;
-        border-radius: 10px;
+        gap: 7px;
+        padding: 10px;
+        margin: 13px 0;
+        border-radius: 8px;
     }
 
     .post-share-label {
         grid-column: 1 / -1;
         width: auto;
-        margin: 0 0 4px;
+        margin: 0 0 2px;
         text-align: right;
     }
 
     .post-share-btn {
         width: 100%;
         min-width: 0;
-        padding: 11px 5px;
-        font-size: 12px;
+        padding: 8px 4px;
+        font-size: 11px;
         white-space: nowrap;
     }
 
@@ -4204,104 +4230,66 @@ body.is-post-page .game-post.is-full-post {
     }
 
 }
-/* X SHARE BUTTON */
 
-.share-x {
-    background: #000000;
-    border: 1px solid #555;
-    color: #ffffff !important;
+
+/* =========================================================
+   TELEGRAM DOWNLOAD BUTTON
+========================================================= */
+
+.telegram-download {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 18px;
+    margin-top: 12px;
+    background: #229ED9;
+    color: #fff !important;
+    border-radius: 10px;
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all .25s ease;
 }
 
-.share-x:hover {
-    background: #222222;
-    border-color: #888;
-}
-/* FACEBOOK SHARE BUTTON */
-
-.share-facebook {
-    background: #1877F2;
-    border: 1px solid #1877F2;
-    color: #ffffff !important;
-}
-
-.share-facebook:hover {
-    background: #0d65d9;
-    border-color: #0d65d9;
-}
-/* NATIVE SHARE BUTTON */
-
-.share-native {
-    background: #7c3aed;
-    border: 1px solid #7c3aed;
-    color: #ffffff !important;
-}
-
-.share-native:hover {
-    background: #6d28d9;
-    border-color: #6d28d9;
-}
-/* Native Share Button */
-.post-share-btn.share-native {
-    background: #7656d6;
-    color: #fff;
-    border: 1px solid #8b70e8;
-}
-
-.post-share-btn.share-native:hover {
-    background: #6242c2;
-    border-color: #a18af0;
+.telegram-download:hover {
+    background: #168AC4;
     transform: translateY(-2px);
-}
-
-.telegram-download{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  width:100%;
-  box-sizing:border-box;
-  padding:14px 18px;
-  margin-top:12px;
-  background:#229ED9;
-  color:#fff !important;
-  border-radius:10px;
-  text-decoration:none !important;
-  font-size:15px;
-  font-weight:700;
-  transition:all .25s ease;
-}
-
-.telegram-download:hover{
-  background:#168AC4;
-  transform:translateY(-2px);
-  box-shadow:0 6px 18px rgba(34,158,217,.25);
+    box-shadow: 0 6px 18px rgba(34,158,217,.25);
 }
 
 
-.guide-download{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  width:100%;
-  max-width:256px;
-  box-sizing:border-box;
-  padding:16px 18px;
-  margin:20px auto 12px;
-  background:#1689e8;
-  color:#fff !important;
-  border-radius:10px;
-  text-decoration:none !important;
-  font-size:15px;
-  font-weight:700;
-  transition:all .25s ease;
+/* =========================================================
+   GUIDE DOWNLOAD BUTTON
+========================================================= */
+
+.guide-download {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 256px;
+    box-sizing: border-box;
+    padding: 16px 18px;
+    margin: 20px auto 12px;
+    background: #1689e8;
+    color: #fff !important;
+    border-radius: 10px;
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all .25s ease;
 }
 
-.guide-download:hover{
-  background:#0875cf;
-  transform:translateY(-2px);
-  box-shadow:0 6px 18px rgba(22,137,232,.25);
+.guide-download:hover {
+    background: #0875cf;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(22,137,232,.25);
 }
+
 /* ==============================
    GameNew Coffee Support Box
 ============================== */
