@@ -4402,3 +4402,25 @@ body.is-post-page .game-post.is-full-post {
         box-sizing: border-box;
     }
 }
+
+/* =========================================
+   FIX: SHOW FULL POST EXCERPT
+========================================= */
+
+.game-post .post-excerpt {
+    display: block !important;
+
+    height: auto !important;
+
+    max-height: none !important;
+
+    min-height: 0 !important;
+
+    overflow: visible !important;
+
+    flex: 0 0 auto !important;
+
+    -webkit-line-clamp: unset !important;
+
+    line-clamp: unset !important;
+}
