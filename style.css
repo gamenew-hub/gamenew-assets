@@ -928,17 +928,17 @@ body {
 
 
 .post-excerpt {
-
     color: var(--muted);
-
     font-size: 15px;
+    line-height: 2.1;
+    max-height: none;
+    height: auto;
+    overflow: visible;
+    display: block;
+}
 
-    line-height: 2;
-
-    max-height: 180px;
-
-    overflow: hidden;
-
+.post-excerpt img {
+    display: none;
 }
 
 
