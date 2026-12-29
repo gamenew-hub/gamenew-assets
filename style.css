@@ -927,18 +927,32 @@ body {
 
 
 
+/* =========================
+   POST EXCERPT
+========================= */
+
 .post-excerpt {
+
     color: var(--muted);
-    font-size: 15px;
-    line-height: 2.1;
+
+    font-size: 13px;
+
+    line-height: 2;
+
     max-height: none;
+
     height: auto;
+
     overflow: visible;
+
     display: block;
+
 }
 
 .post-excerpt img {
+
     display: none;
+
 }
 
 
