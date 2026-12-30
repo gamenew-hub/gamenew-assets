@@ -4424,3 +4424,145 @@ body.is-post-page .game-post.is-full-post {
 
     line-clamp: unset !important;
 }
+
+
+/* =========================================
+   GAMENEW - COMPACT SHARE ICONS
+========================================= */
+
+.post-share {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0;
+    padding: 11px 13px;
+    background: #171717;
+    border: 1px solid #333;
+    border-right: 3px solid #e32626;
+    border-radius: 9px;
+}
+
+.post-share-label {
+    color: #ddd;
+    font-size: 12px;
+    font-weight: 700;
+    margin-left: 5px;
+    white-space: nowrap;
+}
+
+.post-share-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px !important;
+    height: 39px !important;
+    min-width: 39px !important;
+
+    padding: 0 !important;
+    margin: 0;
+
+    border-radius: 7px;
+    color: #fff !important;
+    text-decoration: none !important;
+
+    transition: all .25s ease;
+}
+
+.post-share-btn svg {
+    display: block;
+    width: 21px !important;
+    height: 21px !important;
+    max-width: 21px !important;
+    max-height: 21px !important;
+    flex-shrink: 0;
+}
+
+.post-share-btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+    box-shadow: 0 4px 12px rgba(0,0,0,.25);
+}
+
+.post-share-btn:active {
+    transform: scale(.94);
+}
+
+/* TELEGRAM */
+.share-telegram {
+    background: #229ED9;
+}
+
+/* WHATSAPP */
+.share-whatsapp {
+    background: #20a464;
+}
+
+/* X */
+.share-x {
+    background: #000;
+    border: 1px solid #555;
+}
+
+/* FACEBOOK */
+.share-facebook {
+    background: #1877F2;
+}
+
+/* NATIVE SHARE */
+.post-share-btn.share-native {
+    background: #7656d6;
+    border: 1px solid #8b70e8;
+}
+
+/* COPY LINK */
+.share-copy {
+    background: #292929;
+    border: 1px solid #555;
+}
+
+.share-copy:hover {
+    background: #3b3b3b;
+}
+
+/* SHARE NOTICE */
+.share-notice {
+    font-size: 11px;
+    padding: 6px 10px;
+    margin-right: 5px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    .post-share {
+        gap: 7px;
+        padding: 10px;
+    }
+
+    .post-share-label {
+        width: 100%;
+        margin: 0 0 3px;
+    }
+
+    .post-share-btn {
+        width: 36px !important;
+        height: 36px !important;
+        min-width: 36px !important;
+    }
+
+    .post-share-btn svg {
+        width: 19px !important;
+        height: 19px !important;
+        max-width: 19px !important;
+        max-height: 19px !important;
+    }
+
+    .share-notice {
+        width: 100%;
+        margin: 4px 0 0;
+        box-sizing: border-box;
+    }
+}
